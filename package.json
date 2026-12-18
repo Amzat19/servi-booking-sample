@@ -1,0 +1,37 @@
+{
+  "name": "servi-booking-sample",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Book a pro's time, pay into escrow, and manage the booking on both sides. A self-contained extract of the Servi booking feature I built for TheGigs.co.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@headlessui/vue": "^1.7.19",
+    "@unhead/vue": "^1.9.14",
+    "axios": "^1.7.4",
+    "lucide-vue-next": "^0.441.0",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.2",
+    "vue3-toastify": "^0.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.7",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vue/test-utils": "^2.4.6",
+    "autoprefixer": "^10.4.16",
+    "happy-dom": "^14.12.3",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.4.2",
+    "vite": "^5.4.0",
+    "vitest": "^1.6.1",
+    "vue-tsc": "^2.0.0"
+  }
+}
